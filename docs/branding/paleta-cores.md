@@ -12,55 +12,45 @@ A identidade da Automind foi concebida para transmitir **confiança, inovação,
 
 A paleta foi escolhida para criar uma identidade moderna e sofisticada, inspirada em empresas SaaS e de Inteligência Artificial, mantendo excelente contraste e legibilidade.
 
-| Identificação           | Elemento      | HEX       | Uso                                         |
-| ----------------------- | ------------- | --------- | ------------------------------------------- |
-| `--color-midnight-navy` | Midnight Navy | `#0B1120` | Background principal da página              |
-| `--color-slate`         | Slate         | `#111827` | Superfícies, cards e áreas secundárias      |
-| `--color-slate-light`   | Slate Light   | `#334155` | Bordas e divisores                          |
-| `--color-white`         | White         | `#F8FAFC` | Textos principais e elementos de destaque   |
-| `--color-gray`          | Gray          | `#CBD5E1` | Textos secundários e descrições             |
-| `--color-electric-blue` | Electric Blue | `#2563EB` | Cor primária, destaques e elementos de ação |
-| `--color-cyan`          | Cyan          | `#06B6D4` | Cor secundária e elementos de destaque      |
-| `--color-emerald`       | Emerald       | `#10B981` | CTAs principais                             |
-| `--color-emerald-dark`  | Emerald Dark  | `#059669` | Estado de hover dos CTAs                    |
-
-> **Observação:** As identificações acima devem corresponder às variáveis ou referências utilizadas na implementação do projeto.
+| Variavel                  | Elemento             | Cor           | Hex       |
+| ------------------------- | -------------------- | ------------- | --------- |
+| `cor-background-principal`  | Background Principal | Midnight Navy | `#0B1120` |
+| `cor-background-secundario` | Superfícies / Cards  | Slate         | `#111827` |
+| `cor-borda`                 | Bordas               | Slate Light   | `#334155` |
+| `cor-texto-principal`      | Texto Principal      | White         | `#F8FAFC` |
+| `cor-texto-secundario`      | Texto Secundário     | Gray          | `#CBD5E1` |
+| `cor-principal`             | Cor Primária         | Electric Blue | `#2563EB` |
+| `cor-secundaria`            | Cor Secundária       | Cyan          | `#06B6D4` |
+| `cor-destaque`              | CTA Principal        | Emerald       | `#10B981` |
+| `cor-destaque-hover`        | Hover CTA            | Emerald Dark  | `#059669` |
+| `cor-estrela`        | Estrelas            | Amber  | `#FBBF24` |
 
 ## Gradientes
 
-### Gradiente do Hero
-
-**Cores:** Electric Blue → Cyan
+### Principal
 
 ```css
 #2563EB → #06B6D4
 ```
 
-**Utilizado em:**
+Variável:
 
-- Hero;
-- elementos visuais de destaque relacionados ao Hero.
+`gradiente-principal-`
 
-### Gradiente de Elementos de Destaque
+> Há dois gradientes: 180deg ou 135deg
 
-**Cores:** Cyan → Purple
+<!-- ### Secundário
 
 ```css
 #06B6D4 → #8B5CF6
 ```
 
-**Utilizado em:**
+Variável:
 
-- elementos de destaque;
-- elementos decorativos da interface.
+`gradiente-secundario` -->
 
-### Glow
+<!-- ### Glow
 
 ```css
 rgba(37,99,235,.25)
-```
-
-**Utilizado em:**
-
-- efeitos de brilho;
-- elementos decorativos associados aos destaques visuais.
+``` -->

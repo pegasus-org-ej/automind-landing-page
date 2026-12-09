@@ -1,0 +1,217 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--cor-background-principal);
+}
+
+.fa-brain {
+  font-size: 1.2rem;
+  color: var(--cor-texto-principal);
+}
+
+/* ========================================
+   BASE: CELULAR
+======================================== */
+
+.header-container {
+  width: 100%;
+  min-height: 72px;
+  padding: 16px;
+  margin-inline: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+/* Navegação: dropdown escondido */
+
+.header-nav {
+  position: absolute;
+  top: 72px;
+  left: 0;
+
+  width: 100%;
+  padding: 1.5rem;
+  padding-bottom: 2.5rem;
+
+  background-color: var(--cor-background-secundario);
+  border-bottom: 2px solid var(--cor-borda);
+  box-sizing: border-box;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.header-nav.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.header-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.5rem;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.header-item {
+  color: var(--cor-texto-secundario);
+  font-family: var(--fonte-texto);
+  font-size: 0.95rem;
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.header-item:hover {
+  color: var(--cor-secundaria);
+}
+
+/* CTA dentro do menu mobile */
+
+.header-mobile-button {
+  display: block;
+  width: 100%;
+}
+
+.header-mobile-button a {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* Ações (Entrar + botão): escondidas no celular */
+
+.header-actions {
+  display: none;
+}
+
+.header-login {
+  color: var(--cor-texto-principal);
+  text-decoration: none;
+}
+
+/* Botão hambúrguer */
+
+.header-toggle {
+  display: block;
+  justify-self: end;
+
+  padding: 0.5rem;
+
+  border: 0;
+  background: transparent;
+
+  cursor: pointer;
+}
+
+.header-toggle span {
+  display: block;
+
+  width: 24px;
+  height: 2px;
+  margin: 5px 0;
+
+  background: var(--cor-texto-principal);
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* Hambúrguer → X */
+
+.header-toggle.is-active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.header-toggle.is-active span:nth-child(2) {
+  opacity: 0;
+}
+
+.header-toggle.is-active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (min-width: 768px) {
+  .header-container {
+    grid-template-columns: auto 1fr auto;
+    padding: 16px 20px;
+    gap: 1rem;
+  }
+
+  /* desfaz o dropdown */
+  .header-nav {
+    position: static;
+    justify-self: center;
+
+    width: auto;
+    padding: 0;
+
+    background: none;
+    border-bottom: 0;
+
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: none;
+  }
+
+  .header-menu {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .header-item{
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .header-mobile-button {
+    display: none;
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    gap: 1rem;
+  }
+
+  /* sem hambúrguer */
+  .header-toggle {
+    display: none;
+  }
+}
+
+/* ========================================
+   PC
+======================================== */
+
+@media (min-width: 1024px) {
+  .header-container {
+    padding: 16px 40px;
+  }
+}

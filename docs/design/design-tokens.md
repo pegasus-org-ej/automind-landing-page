@@ -26,7 +26,7 @@ Sempre que possível, utilize estes valores em vez de números arbitrários.
 # Border Radius
 
 | Variável            |  Valor |
-| ------------------- | -----: |
+| ------------------- | -----: | 
 | `--borda-radius-sm` | `12px` |
 | `--borda-radius-md` | `20px` |
 
@@ -34,9 +34,10 @@ Sempre que possível, utilize estes valores em vez de números arbitrários.
 
 # Bordas
 
-| Variável  |                 Valor |
-| --------- | --------------------: |
-| `--borda` | `0.8px solid #334155` |
+| Variável  | Valor                 | Finalidade |
+| --------- | --------------------: | ---------- |
+| `--borda` | `0.8px solid #334155` | Borda padrão de cards, seções e botão secundário |
+| `--borda-opacidade` | `0.8px solid rgba(37, 99, 235, 0.27)` | Borda azul translúcida dos containers de ícone e do `.badge` |
 
 ---
 
@@ -46,7 +47,3 @@ Sempre que possível, utilize estes valores em vez de números arbitrários.
 - Evite utilizar valores "hardcoded" quando já existir um token equivalente.
 - Caso seja necessário criar um novo token, ele deve ser documentado neste arquivo antes de ser utilizado no projeto.
 - Os nomes das variáveis seguem a convenção CSS Custom Properties (`--nome-da-variavel`) para facilitar sua utilização em HTML, CSS e futuros frameworks como Tailwind CSS ou React.
-
-> **Verificar:** confirmar se todos os tokens documentados correspondem às variáveis atualmente existentes no `variables.css` e se os valores registrados estão atualizados.
-
-> **Verificar:** confirmar se existem outros tokens relevantes no projeto que devam ser documentados, como sombras, transições, larguras, alturas ou breakpoints. O guia recomenda documentá-los apenas quando forem valores reutilizáveis e relevantes para manutenção.

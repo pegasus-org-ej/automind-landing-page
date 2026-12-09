@@ -1,0 +1,33 @@
+.interesse-header {
+  max-width: 720px;
+  margin: 0 auto var(--espacamento-5);
+  text-align: center;
+}
+
+/* ===== Cards ===== */
+.interesse-card-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--espacamento-3);
+  background: var(--gradiente-secundario);
+  border: var(--borda-opacidade);
+  border-radius: var(--borda-radius-sm);
+  color: var(--cor-secundaria);
+  font-size: 1.25rem;
+}
+
+/* ===== Responsivo ===== */
+@media (min-width: 768px) {
+  .container-card {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-card {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

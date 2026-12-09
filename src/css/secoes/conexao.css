@@ -1,0 +1,26 @@
+.conexao-header {
+  max-width: 720px;
+  margin: 0 auto var(--espacamento-5);
+  text-align: center;
+}
+
+/* ===== Cards ===== */
+
+.card .container-icone {
+  margin-bottom: var(--espacamento-3);
+  border: var(--borda-opacidade);
+  font-size: 1.25rem;
+}
+
+/* ===== Responsivo ===== */
+@media (min-width: 768px) {
+  .container-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .conexao .container-card {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
